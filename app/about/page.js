@@ -6,10 +6,7 @@ export default function Page() {
       <p>Student number: S22464777</p>
 
       <h2>Video Demo</h2>
-      <p>
-        Below is a placeholder for the demo video. Replace the <code>src</code> with your own
-        uploaded video file or YouTube link when ready.
-      </p>
+      
 
       <video
         width="640"

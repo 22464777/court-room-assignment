@@ -21,7 +21,9 @@ body[data-theme="dark"]  { background: #121212; color: #fafafa; }
   align-items: center;
   padding: 10px 16px;
   border-bottom: 2px solid currentColor;
-  position: sticky; top: 0; background: inherit;
+  position: sticky; 
+  top: 0; 
+  background: inherit;
 }
 .header .spacer { width: 1px; }
 .brand { font-weight: 700; }
@@ -29,40 +31,68 @@ body[data-theme="dark"]  { background: #121212; color: #fafafa; }
 
 /* Theme button */
 .themeBtn {
-  border: 1px solid currentColor; border-radius: 8px;
-  background: transparent; padding: 6px 10px; cursor: pointer;
+  border: 1px solid currentColor; 
+  border-radius: 8px;
+  background: transparent; 
+  padding: 6px 10px; 
+  cursor: pointer;
 }
 
 /* Hamburger with CSS transform */
 .hamburger {
-  width: 40px; height: 36px; border: 1px solid currentColor;
-  border-radius: 10px; background: transparent; display: grid; place-items: center;
+  width: 40px; 
+  height: 36px; 
+  border: 1px solid currentColor;
+  border-radius: 10px; 
+  background: transparent; 
+  display: grid; 
+  place-items: center;
 }
 .hamburger span {
-  width: 18px; height: 2px; background: currentColor; display: block;
+  width: 18px; 
+  height: 2px; 
+  background: currentColor; 
+  display: block;
   transition: transform .25s ease, opacity .25s ease;
 }
 .hamburger span:nth-child(1) { transform-origin: left center; }
 .hamburger span:nth-child(3) { transform-origin: left center; }
-.hamburger.open span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
-.hamburger.open span:nth-child(2) { opacity: 0; }
-.hamburger.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+/* 🔹 Swap: X when closed, 3 lines when open */
+.hamburger:not(.open) span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.hamburger:not(.open) span:nth-child(2) { opacity: 0; }
+.hamburger:not(.open) span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
 
 /* Show menu only when hamburger is open, on all screen sizes */
-.nav { display: none; flex-direction: column; gap: 8px; padding: 8px 16px; border-bottom: 1px solid currentColor; }
+.nav { 
+  display: none; 
+  flex-direction: column; 
+  gap: 8px; 
+  padding: 8px 16px; 
+  border-bottom: 1px solid currentColor; 
+}
 .nav.show { display: flex; }
 
 /* Optional: on wide screens, make links in a row when open */
 @media (min-width: 769px) {
-  .nav.show { flex-direction: row; gap: 12px; }
+  .nav.show { 
+    flex-direction: row; 
+    gap: 12px; 
+  }
 }
 
 /* Nav */
 .nav {
-  display: flex; gap: 12px; padding: 8px 16px; border-bottom: 1px solid currentColor;
+  display: flex; 
+  gap: 12px; 
+  padding: 8px 16px; 
+  border-bottom: 1px solid currentColor;
 }
 .nav a {
-  padding: 6px 10px; border-radius: 8px; text-decoration: none; color: inherit;
+  padding: 6px 10px; 
+  border-radius: 8px; 
+  text-decoration: none; 
+  color: inherit;
 }
 .nav a[aria-current="page"] { outline: 2px solid currentColor; }
 
@@ -82,9 +112,7 @@ body[data-theme="dark"]  { background: #121212; color: #fafafa; }
 }
 
 /* Make the hamburger bars follow theme colour */
-.hamburger span {
-  background: currentColor;
-}
+.hamburger span { background: currentColor; }
 
 /* Optional: subtle hover so it’s visible on both themes */
 .header .themeBtn:hover,

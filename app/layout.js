@@ -57,7 +57,7 @@ export default function RootLayout({ children }) {
         {/* HEADER */}
         <header className="header">
           <div className="brand">
-            <strong>Assignment 1</strong>
+            <strong>Assignment 2</strong>
           </div>
           <div className="spacer" />
           <div className="student">Student No: S22464777</div>
@@ -93,6 +93,7 @@ export default function RootLayout({ children }) {
           <NavLink href="/pre-lab-questions">Pre-lab Questions</NavLink>
           <NavLink href="/escape-room">Escape Room</NavLink>
           <NavLink href="/coding-races">Coding Races</NavLink>
+          <Link href="/court-room">Court Room</Link> 
           <NavLink href="/about">About</NavLink>
         </nav>
 
